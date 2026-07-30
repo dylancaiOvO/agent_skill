@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent Expert Frontend"
+  short_description: "Understand and guide any Agent product"
+  default_prompt: "Use $agent-expert-frontend to understand this Agent project and handle my request as its expert frontend."
+policy:
+  allow_implicit_invocation: true
