@@ -1,0 +1,6 @@
+interface:
+  display_name: "Smart Mode 2.0"
+  short_description: "手动启动后按任务优先选用包内技能，分步处理、检查结果并按需复盘"
+  default_prompt: "请用 $smart-mode 处理当前任务，先说明计划和验收方式。"
+policy:
+  allow_implicit_invocation: false

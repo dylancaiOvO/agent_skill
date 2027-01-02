@@ -1,0 +1,2 @@
+*.sh text eol=lf
+references/pstack/statechart/scripts/statechart text eol=lf
